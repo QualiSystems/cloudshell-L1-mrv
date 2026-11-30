@@ -3,9 +3,9 @@
 
 # **MRV MCC L1 Shell**
 
-Release date: 11/18/2026 
+Release date: 11/30/2026 
 
-Shell version: 3.0.0
+Shell version: 3.0.2
 
 Document version: 1.0
 
@@ -41,7 +41,7 @@ The MRV MCC L1 Shell is based on the [**Layer 1 Switch Shell Standard**](https:/
 
 Release: **MRV MCC L1 Shell**
 
-▪ CloudShell version: 2026.1 and above (runs on the server's bundled Python 3.13 x64; the offline packages are built for it)
+▪ CloudShell version: 2026.1 and above. The driver runs on the server's bundled Python 3 (3.9 on 2026.1, 3.13 on 2026.2 and above); the offline packages cover both
 
 ▪ For CloudShell versions with Python 2.7 only, use shell version 2.0.6
 
